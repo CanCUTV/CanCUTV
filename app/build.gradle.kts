@@ -134,7 +134,12 @@ android {
             "APP_ANON_KEY",
             "\"${escapeBuildConfigString(localSecretValue("APP_ANON_KEY").ifBlank { localSecretValue("SUPABASE_ANON_KEY") })}\""
         )
-
+        buildConfigField(
+            "String",
+            "DEFAULT_TORRENTIO_MANIFEST",
+            "\"${escapeBuildConfigString(localSecretValue("DEFAULT_TORRENTIO_MANIFEST"))}\""
+        )
+        
 
         // Keep release downloads ARM-universal by default. Developers can add x86
         // emulator support with -PincludeX86Abis=true without changing this file.
