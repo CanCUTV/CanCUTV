@@ -14,7 +14,7 @@
     <string name="tmdb_attribution" translatable="false">This product uses the TMDB API but is not endorsed or certified by TMDB.</string>
     <string name="introhater_attribution" translatable="false">Contains skip times from IntroHater (introhater.com), available under the ODbL.</string>
     <string name="skipdb_attribution" translatable="false">Contains movie skip times from SkipDB (skipdb.tv), available under the Open Database License (opendatacommons.org/licenses/odbl/1-0).</string>
-    <string name="authorized_sources_notice">ARVIO is a media hub for sources you configure. A catalog entry does not grant viewing rights. Connect only services and media you are authorized to use.</string>
+    <string name="authorized_sources_notice">CanCU TV is a media hub for sources you configure. A catalog entry does not grant viewing rights. Connect only services and media you are authorized to use.</string>
     <string name="credits_and_copyright">Credits &amp; copyright reports</string>
     <string name="thesportsdb_attribution">Sports data and artwork provided by TheSportsDB.</string>
     <string name="trailers_on_youtube">Trailers on YouTube</string>
@@ -162,7 +162,7 @@
     <string name="volume_boost">Volume Boost</string>
     <string name="dns_provider">DNS Provider</string>
     <string name="custom_user_agent">Custom User-Agent</string>
-    <string name="custom_user_agent_desc">Leave blank to use ARVIO defaults. Custom values apply when a source does not provide its own User-Agent.</string>
+    <string name="custom_user_agent_desc">Leave blank to use CanCU TV defaults. Custom values apply when a source does not provide its own User-Agent.</string>
     <string name="add_playlist">Add Playlist</string>
     <string name="refresh_iptv">Refresh TV Data</string>
     <string name="delete_iptv">Delete TV Playlists</string>
@@ -266,7 +266,7 @@
     <string name="set_profile_pin">Set Profile PIN</string>
     <string name="done">Done</string>
     <string name="save">Save</string>
-    <string name="connect_to_cloud">Connect to ARVIO Cloud</string>
+    <string name="connect_to_cloud">Connect to CanCU TV Cloud</string>
     <string name="view_collection">View Collection</string>
 
     <!-- In-player subtitle settings panel -->
@@ -300,14 +300,14 @@
     <string name="ai_scan_qr_desc">Open a browser on your phone to enter the API key</string>
     <string name="ai_groq_disclaimer">Groq free tier: ~30 requests/min_</string>
     <string name="ai_gemini_disclaimer">Requires a billing-enabled Google account. Cost: about $0.05–0.10 per movie</string>
-    <string name="ai_premium_model">Included with ARVIO Premium</string>
-    <string name="ai_premium_model_note">No API key needed · For ARVIO Premium accounts</string>
+    <string name="ai_premium_model">Included with CanCU TV Premium</string>
+    <string name="ai_premium_model_note">No API key needed · For CanCU TV Premium accounts</string>
     <string name="ai_premium_usage">%1$s of %2$s hours used this month</string>
     <string name="ai_premium_disclaimer">Movies, shows and live TV share this monthly allowance. Hours are based on average dialogue, and live TV uses them about %1$d times as fast. If you add your own API key, it takes over when the allowance runs out.</string>
-    <string name="player_ai_premium_sign_in">AI subtitles: sign in to your ARVIO account to use ARVIO Premium</string>
-    <string name="player_ai_premium_required">AI subtitles: your account doesn\'t have ARVIO Premium yet. See arvio.tv</string>
-    <string name="player_ai_premium_limit">AI subtitles: this month\'s ARVIO Premium allowance is used up</string>
-    <string name="player_ai_premium_unavailable">AI subtitles: ARVIO Premium translation isn\'t available right now</string>
+    <string name="player_ai_premium_sign_in">AI subtitles: sign in to your CanCU TV account to use CanCU TV Premium</string>
+    <string name="player_ai_premium_required">AI subtitles: your account doesn\'t have CanCU TV Premium yet. See arvio.tv</string>
+    <string name="player_ai_premium_limit">AI subtitles: this month\'s CanCU TV Premium allowance is used up</string>
+    <string name="player_ai_premium_unavailable">AI subtitles: CanCU TV Premium translation isn\'t available right now</string>
     <string name="ai_key_not_set">Not set</string>
     <string name="ai_model_dialog_subtitle">Select the AI provider and model for subtitle translation</string>
     <string name="ai_groq_model_note">Free tier: 30 RPM / 500K RPD</string>
@@ -401,7 +401,7 @@
     <string name="settings_home_server">Home Server</string>
     <string name="library_homeserver_tab">Homeserver</string>
     <string name="settings_trakt_rate_limited">Trakt is temporarily limiting activation requests. Please wait a few minutes and try again.</string>
-    <string name="settings_app_version_label">ARVIO V%1$s</string>
+    <string name="settings_app_version_label">CanCU TV V%1$s</string>
     <string name="settings_label_url">URL</string>
     <string name="settings_home_server_https_note">Use HTTPS where possible. HTTP server URLs are allowed for local networks but are not encrypted.</string>
     <string name="homeserver_silo_help">Silo: use the Jellyfin-compatible server address supplied by the owner. If needed, enter username#ProfileName (or email#ProfileName). For a protected profile, enter password#PIN. An admin account is not required.</string>
@@ -438,7 +438,7 @@
     <string name="settings_simkl_instruction_touch">Tap the button. It copies the code and opens %1$s. Paste the code there (long-press the field) and sign in. This window finishes on its own.</string>
     <string name="settings_activation_visit_instruction">Visit %1$s on your phone or computer and enter this code:</string>
     <string name="settings_input_hint_enter">Enter %1$s...</string>
-    <string name="settings_iptv_epg_note">EPG supports multiple sources for this playlist. Add one URL per line; ARVIO will match them in order.</string>
+    <string name="settings_iptv_epg_note">EPG supports multiple sources for this playlist. Add one URL per line; CanCU TV will match them in order.</string>
     <string name="settings_label_playlist_name">Playlist Name</string>
     <string name="settings_label_m3u_or_xtream">M3U URL or Xtream Host</string>
     <string name="settings_ph_provider_host">https://provider.host:port</string>
@@ -459,22 +459,22 @@
     <string name="settings_label_title">Title</string>
     <string name="settings_add_quality_filter">Add Quality Filter</string>
     <string name="settings_edit_quality_filter">Edit Quality Filter</string>
-    <string name="settings_plex_auth_touch_instruction">Open the auth page, sign in, then return to ARVIO. This screen will finish automatically.</string>
+    <string name="settings_plex_auth_touch_instruction">Open the auth page, sign in, then return to CanCU TV. This screen will finish automatically.</string>
     <string name="settings_plex_auth_tv_instruction">Scan the QR code or open the auth page and confirm this code</string>
-    <string name="settings_jellyfin_auth_instruction">Open your Jellyfin app or web UI, go to Quick Connect, enter this code, then return to ARVIO.</string>
+    <string name="settings_jellyfin_auth_instruction">Open your Jellyfin app or web UI, go to Quick Connect, enter this code, then return to CanCU TV.</string>
     <string name="settings_quality_filters_subtitle">Device-local filters. Matching streams are excluded.</string>
     <string name="settings_no_filters_yet">No filters configured yet.</string>
     <string name="settings_unnamed_device">Unnamed Device</string>
     <string name="settings_add_filter">Add Filter</string>
     <string name="settings_label_device_preset_name">Device / Preset Name</string>
     <string name="settings_label_regex_pattern">Regex Pattern</string>
-    <string name="settings_cloud_signin_title">ARVIO Cloud Sign-in</string>
+    <string name="settings_cloud_signin_title">CanCU TV Cloud Sign-in</string>
     <string name="settings_label_email">Email</string>
     <string name="settings_label_password">Password</string>
     <string name="settings_btn_create">Create</string>
     <string name="settings_cloud_signin_hint_touch">Enter your email and password to sign in.</string>
     <string name="settings_cloud_signin_hint_tv">Tip: Use TV keyboard. D-pad to navigate.</string>
-    <string name="settings_cloud_pairing_title">ARVIO Cloud Pairing</string>
+    <string name="settings_cloud_pairing_title">CanCU TV Cloud Pairing</string>
     <string name="settings_pair_signin_link_device">Sign in with your email and password to link this device.</string>
     <string name="settings_pair_scan_qr_link_tv">Scan this QR code to sign in and link this TV.</string>
     <string name="settings_pair_code">Code: %1$s</string>
@@ -500,7 +500,7 @@
     <string name="settings_force_trakt_sync_desc" tools:ignore="MissingTranslation">Download full watch history, playback progress and continue watching from Trakt.tv</string>
     <string name="settings_syncing_trakt_now" tools:ignore="MissingTranslation">Syncing Trakt data now…</string>
     <string name="settings_disconnect">Disconnect</string>
-    <string name="settings_cloud_disconnect_confirm_title">Disconnect ARVIO Cloud?</string>
+    <string name="settings_cloud_disconnect_confirm_title">Disconnect CanCU TV Cloud?</string>
     <string name="settings_cloud_disconnect_confirm_desc">You\'ll need to sign in again to sync your settings.</string>
     <string name="settings_trakt_disconnect_confirm_title">Disconnect Trakt.tv?</string>
     <string name="settings_trakt_disconnect_confirm_desc">Your watch history and lists will no longer sync.</string>
@@ -513,7 +513,7 @@
     <string name="settings_section_audio">AUDIO</string>
     <string name="settings_section_appearance">APPEARANCE</string>
     <string name="settings_allow_unknown_sources">Allow Unknown Sources</string>
-    <string name="settings_allow_unknown_sources_desc">Allow installs from unknown sources for ARVIO so the downloaded update APK can be installed.</string>
+    <string name="settings_allow_unknown_sources_desc">Allow installs from unknown sources for CanCU TV so the downloaded update APK can be installed.</string>
     <string name="settings_open_settings">Open Settings</string>
     <string name="settings_overview">Overview</string>
     <string name="settings_focused_setting">Focused setting</string>
@@ -533,7 +533,7 @@
     <string name="settings_desc_catalogs">Discover, rename, order and remove home rows and list catalogs.</string>
     <string name="settings_desc_stremio">Manage third-party add-ons used for catalog and source discovery.</string>
     <string name="settings_desc_accounts">Cloud sync, Trakt connection and account controls.</string>
-    <string name="settings_desc_default">Configure ARVIO for this profile.</string>
+    <string name="settings_desc_default">Configure CanCU TV for this profile.</string>
     <string name="settings_pill_app">App %1$s</string>
     <string name="settings_pill_audio">Audio %1$s</string>
     <string name="settings_pill_default">Default %1$s</string>
@@ -580,7 +580,7 @@
     <string name="mdblist_code_denied">MDBList authorization denied.</string>
     <string name="mdblist_connect_with_key">Enter API Key manually</string>
     <string name="mdblist_reconnect_required">MDBList no longer accepts this connection. Connect MDBList again to resume syncing.</string>
-    <string name="mdblist_session_unavailable">MDBList could not be reached, so syncing is paused. ARVIO keeps retrying; reconnect MDBList if this lasts.</string>
+    <string name="mdblist_session_unavailable">MDBList could not be reached, so syncing is paused. CanCU TV keeps retrying; reconnect MDBList if this lasts.</string>
     <string name="mdblist_library_unavailable">MDBList could not be reached right now. Try again in a few minutes.</string>
     <string name="mdblist_library_load_failed">Could not load this list from MDBList. Try again.</string>
     <!-- Tracking Integrations sub-page -->
@@ -653,7 +653,7 @@
     <string name="settings_play_build">Play build</string>
     <string name="settings_help_choose_title">Choose a setting</string>
     <string name="settings_help_choose_desc">Move into the center panel to edit the selected section.</string>
-    <string name="settings_help_app_language_desc">Changes the interface and metadata language used by ARVIO.</string>
+    <string name="settings_help_app_language_desc">Changes the interface and metadata language used by CanCU TV.</string>
     <string name="settings_help_default_audio_desc">Preferred audio language when multiple tracks exist.</string>
     <string name="settings_help_default_subtitle_desc">Preferred subtitle language when playback starts.</string>
     <string name="settings_help_secondary_subtitle">Secondary subtitle</string>
@@ -686,7 +686,7 @@
     <string name="settings_help_catalog_row_desc">Rename, reorder, change layout or remove this catalog.</string>
     <string name="settings_help_addon">Add-on</string>
     <string name="settings_help_addon_desc">Enable, disable, add or remove third-party add-on sources.</string>
-    <string name="settings_help_cloud_account_desc">Connect or disconnect ARVIO cloud sync.</string>
+    <string name="settings_help_cloud_account_desc">Connect or disconnect CanCU TV cloud sync.</string>
     <string name="settings_help_trakt">Trakt</string>
     <string name="settings_help_trakt_desc">Connect or disconnect Trakt watch history and lists.</string>
     <string name="settings_help_force_sync_desc">Push/pull the latest synced profile data now.</string>
@@ -818,14 +818,14 @@
     <string name="settings_section_stremio_addons">STREMIO ADD-ONS</string>
     <string name="settings_status_installed">Installed</string>
     <string name="settings_disabled">Disabled</string>
-    <string name="settings_arvio_cloud">ARVIO Cloud</string>
+    <string name="settings_arvio_cloud">CanCU TV Cloud</string>
     <string name="settings_cloud_account_desc">Optional account for syncing profiles, add-ons, catalogs and IPTV settings</string>
     <string name="settings_trakt_desc">Sync watch history, progress, and watchlist</string>
     <string name="settings_telegram_desc">Search your channels and groups for video files</string>
     <string name="settings_badge_open">Open</string>
     <string name="settings_sync_local_cloud_now">Syncing local and cloud state now</string>
     <string name="settings_upload_restore_now">Upload local state, then restore from cloud now</string>
-    <string name="settings_signin_to_force_sync">Sign in to ARVIO Cloud to force sync</string>
+    <string name="settings_signin_to_force_sync">Sign in to CanCU TV Cloud to force sync</string>
     <string name="settings_badge_syncing">Syncing</string>
     <string name="settings_badge_sync">Sync</string>
     <string name="settings_update_managed_play">This install is managed by the Play Store</string>
@@ -836,8 +836,8 @@
     <string name="settings_quiet_update_notifications_desc">Show a small notice at startup instead of the update popup. Install from App Update.</string>
     <string name="settings_sidebar_update_available">Update %1$s available. Install it from System → App Update.</string>
     <string name="home_update_available_quiet">Update %1$s is available. Install it from Settings → System → App Update.</string>
-    <string name="settings_update_latest">You already have the latest ARVIO version</string>
-    <string name="settings_update_check_releases">Check GitHub Releases for the latest ARVIO APK</string>
+    <string name="settings_update_latest">You already have the latest CanCU TV version</string>
+    <string name="settings_update_check_releases">Check GitHub Releases for the latest CanCU TV APK</string>
     <string name="settings_badge_play">Play</string>
     <string name="settings_badge_install">Install</string>
     <string name="settings_badge_checking">Checking</string>
@@ -848,9 +848,9 @@
     <string name="settings_usage_statistics">Share usage statistics</string>
     <string name="settings_usage_statistics_desc">Optional Firebase Analytics for screen usage and playback reliability. No titles, searches or provider URLs. Off by default; advertising features stay disabled.</string>
     <string name="settings_privacy_policy">Privacy policy</string>
-    <string name="settings_privacy_policy_desc">Read how ARVIO processes data, retention policies, data providers, and your privacy rights</string>
+    <string name="settings_privacy_policy_desc">Read how CanCU TV processes data, retention policies, data providers, and your privacy rights</string>
     <string name="settings_account_data_deletion">Delete cloud account and data</string>
-    <string name="settings_account_data_deletion_desc">Open the secure ARVIO Cloud account deletion page</string>
+    <string name="settings_account_data_deletion_desc">Open the secure CanCU TV Cloud account deletion page</string>
     <string name="settings_privacy_data_deletion">Privacy and data deletion</string>
     <string name="settings_privacy_data_deletion_desc">Open privacy policy and cloud account deletion page</string>
     <string name="settings_privacy_data_title">Privacy &amp; Data</string>
@@ -861,28 +861,28 @@
     <string name="settings_stats_plugins">%1$d Extensions &amp; Plugins</string>
     <string name="settings_stats_catalogs">%1$d Configured Catalogs</string>
     <string name="settings_force_push">Force Cloud Push</string>
-    <string name="settings_force_push_desc">Upload local settings, add-ons, and watchlist to ARVIO Cloud</string>
+    <string name="settings_force_push_desc">Upload local settings, add-ons, and watchlist to CanCU TV Cloud</string>
     <string name="settings_force_pull">Force Cloud Pull</string>
-    <string name="settings_force_pull_desc">Overwrite local data with the latest snapshot from ARVIO Cloud</string>
+    <string name="settings_force_pull_desc">Overwrite local data with the latest snapshot from CanCU TV Cloud</string>
     <string name="settings_section_sync_stats">Sync statistics</string>
     <string name="settings_section_cloud_actions">Manual cloud operations</string>
     <string name="settings_section_account_security">Account security &amp; deletion</string>
     <string name="settings_sign_out">Sign Out</string>
-    <string name="settings_sign_out_desc">Disconnect this device from your ARVIO Cloud account</string>
+    <string name="settings_sign_out_desc">Disconnect this device from your CanCU TV Cloud account</string>
     <string name="settings_cloud_pull_confirm_title">Force Cloud Pull?</string>
-    <string name="settings_cloud_pull_confirm_desc">Restoring the cloud snapshot will overwrite your local settings, add-ons, catalogs, and watch state with the data stored on ARVIO Cloud. Are you sure you want to proceed?</string>
+    <string name="settings_cloud_pull_confirm_desc">Restoring the cloud snapshot will overwrite your local settings, add-ons, catalogs, and watch state with the data stored on CanCU TV Cloud. Are you sure you want to proceed?</string>
     <string name="settings_cloud_restore">Restore</string>
     <string name="settings_action_push">Push</string>
     <string name="settings_action_pull">Pull</string>
-    <string name="settings_cloud_active">ARVIO Cloud Active</string>
+    <string name="settings_cloud_active">CanCU TV Cloud Active</string>
     <string name="settings_cloud_not_signed_in">Not Signed In</string>
     <string name="settings_cloud_signin_sub">Sign in to backup settings, add-ons, and watchlist across devices</string>
     <string name="settings_cloud_manual_sync_sub">Bidirectional sync (push local state &amp; pull cloud snapshot)</string>
     <string name="settings_cloud_push_status_uploading">Uploading local snapshot to cloud…</string>
     <string name="settings_cloud_push_toast_uploading">Pushing local data to cloud…</string>
-    <string name="settings_cloud_session_expired_status">Cloud session expired. Reconnect ARVIO Cloud.</string>
-    <string name="settings_cloud_session_expired_push_toast">Reconnect ARVIO Cloud to push</string>
-    <string name="settings_cloud_session_expired_pull_toast">Reconnect ARVIO Cloud to pull</string>
+    <string name="settings_cloud_session_expired_status">Cloud session expired. Reconnect CanCU TV Cloud.</string>
+    <string name="settings_cloud_session_expired_push_toast">Reconnect CanCU TV Cloud to push</string>
+    <string name="settings_cloud_session_expired_pull_toast">Reconnect CanCU TV Cloud to pull</string>
     <string name="settings_cloud_push_failed_status">Push failed: %1$s</string>
     <string name="settings_cloud_push_success_status">Local data pushed to cloud successfully</string>
     <string name="settings_cloud_push_success_toast">Cloud push complete</string>
@@ -993,7 +993,7 @@
     <string name="telegram_preparing_qr">Preparing QR code...</string>
     <string name="telegram_connect_title">Connect Telegram</string>
     <string name="telegram_connect_desc">Search your channels and groups for video files whenever you open a movie or show.</string>
-    <string name="telegram_disclaimer">Arvio is not responsible for the content streamed through this feature. Only connect your own account and use it fairly — respect copyright and applicable laws.</string>
+    <string name="telegram_disclaimer">CanCU TV is not responsible for the content streamed through this feature. Only connect your own account and use it fairly — respect copyright and applicable laws.</string>
     <string name="telegram_scan_title">Scan with Telegram</string>
     <string name="telegram_scan_instructions">Open Telegram on your phone → Settings → Devices → Link Desktop Device</string>
     <string name="telegram_qr_code_desc">Telegram QR code</string>
@@ -1059,7 +1059,7 @@
     <string name="plugin_all_cleared">All plugins and extensions cleared successfully</string>
 
     <!-- Extracted from code: Crash report screen -->
-    <string name="crash_title">⚠️ ARVIO Encountered an Error</string>
+    <string name="crash_title">⚠️ CanCU TV Encountered an Error</string>
     <string name="crash_desc_tv">Scan the QR code below with your phone camera to automatically copy the crash report &amp; open our Discord bug channel.</string>
     <string name="crash_desc_mobile">We apologize for the interruption. You can report this crash directly to our Discord channel to help us fix it.</string>
     <string name="crash_qr_hint">Scan to open arvio.tv — 1 tap to copy report &amp; jump into Discord.</string>
@@ -1068,7 +1068,7 @@
     <string name="crash_error_unexpected">Unexpected error</string>
     <string name="crash_copied_toast">Crash details copied! Opening Discord...</string>
     <string name="crash_report_discord">Report on Discord</string>
-    <string name="crash_restart_app">Restart ARVIO</string>
+    <string name="crash_restart_app">Restart CanCU TV</string>
 
     <!-- Extracted from code: Profile, Login and Collections -->
     <string name="profile_edit_title">Edit Profile</string>
@@ -1523,14 +1523,14 @@
     <string name="update_msg_ready_subtitle">%1$s is ready to install.</string>
     <string name="update_msg_installing">Installing update... Please follow the system prompt.</string>
     <string name="update_msg_preparing_install">Handing the update to Android. This can take up to a minute on some TVs.</string>
-    <string name="update_msg_android_installing">Android is installing the update. ARVIO will close when it\'s done.</string>
+    <string name="update_msg_android_installing">Android is installing the update. CanCU TV will close when it\'s done.</string>
     <string name="update_msg_failed">Update failed.</string>
     <string name="update_msg_uptodate">You already have the latest version installed.</string>
     <string name="update_msg_no_info">No release information available.</string>
     <string name="update_msg_current_to_latest">Current version %1$s -&gt; latest %2$s</string>
     <string name="update_msg_current_uptodate">Current version %1$s is up to date</string>
     <string name="update_msg_preparing">Preparing...</string>
-    <string name="update_msg_ready">The latest ARVIO update has been downloaded and is ready to install.</string>
+    <string name="update_msg_ready">The latest CanCU TV update has been downloaded and is ready to install.</string>
     <string name="update_msg_installer_hint">The Android package installer should appear. If it does not, you can try pressing Install again.</string>
     <string name="stream_tab_all_sources">All sources</string>
     <string name="stream_recently_played">Recently played</string>
@@ -1563,7 +1563,7 @@
     <string name="update_install_invalid">Update package is invalid or corrupted.</string>
     <string name="update_install_storage">Not enough storage to install update.</string>
     <string name="update_install_failed">Update install failed.</string>
-    <string name="player_ai_no_key">AI subtitles need your own API key (Settings), or ARVIO Premium. See arvio.tv</string>
+    <string name="player_ai_no_key">AI subtitles need your own API key (Settings), or CanCU TV Premium. See arvio.tv</string>
     <string name="player_ai_rate_limited">AI subtitles: rate limit hit — translation paused.</string>
     <string name="player_ai_invalid_key">AI subtitles: invalid API key.</string>
     <string name="player_ai_translation_error">AI subtitles: translation error — %1$s</string>
@@ -1650,7 +1650,7 @@
     <string name="settings_addon_replace_existing">Replace installed</string>
     <string name="settings_addon_keep_both">Keep both</string>
     <string name="settings_addon_configure_qr_title">Configure %1$s</string>
-    <string name="settings_addon_configure_qr_hint">Scan with your phone, change the settings there and tap Install in ARVIO on your phone. Then choose Refresh add-ons here.</string>
+    <string name="settings_addon_configure_qr_hint">Scan with your phone, change the settings there and tap Install in CanCU TV on your phone. Then choose Refresh add-ons here.</string>
     <string name="settings_community_addons">Community add-ons</string>
     <string name="settings_community_addons_desc">Browse and install add-ons made by the Stremio community</string>
     <string name="settings_community_addons_count">%1$d add-ons from the Stremio community</string>
@@ -1665,7 +1665,7 @@
     <string name="settings_community_addon_uninstall">Uninstall</string>
     <string name="settings_community_addon_removed">Removed %1$s</string>
     <string name="settings_community_addon_setup_hint">This add-on has to be set up before it works. Open Configure, choose your settings, then tap Install on its page.</string>
-    <string name="settings_community_addon_disclaimer">Community add-ons are made by third parties, not by ARVIO. Only install add-ons you trust.</string>
+    <string name="settings_community_addon_disclaimer">Community add-ons are made by third parties, not by CanCU TV. Only install add-ons you trust.</string>
     <string name="settings_community_addon_type_movie">Movies</string>
     <string name="settings_community_addon_type_series">Series</string>
     <string name="settings_community_addon_type_anime">Anime</string>
@@ -1734,8 +1734,8 @@
     <string name="settings_cloud_sync_complete">Cloud sync complete</string>
     <string name="settings_cloud_upload_starting_status">Starting cloud upload...</string>
     <string name="settings_cloud_force_sync_toast">Forcing cloud sync...</string>
-    <string name="settings_cloud_session_expired_sync_status">Cloud session expired. Reconnect ARVIO Cloud, then sync again.</string>
-    <string name="settings_cloud_session_expired_sync_toast">Reconnect ARVIO Cloud to sync</string>
+    <string name="settings_cloud_session_expired_sync_status">Cloud session expired. Reconnect CanCU TV Cloud, then sync again.</string>
+    <string name="settings_cloud_session_expired_sync_toast">Reconnect CanCU TV Cloud to sync</string>
     <string name="settings_cloud_upload_timeout_status">Upload timed out before cloud confirmed it</string>
     <string name="settings_cloud_upload_timeout_toast">Cloud sync upload timed out - try again</string>
     <string name="settings_cloud_upload_failed_status">Upload failed: %1$s</string>
@@ -1758,7 +1758,7 @@
     <string name="settings_homeserver_reachable">Home Server is reachable</string>
     <string name="settings_homeserver_disconnected">Home Server disconnected</string>
     <string name="homeserver_problem_sign_in">The sign-in for %1$s has expired. Connect it again in Settings.</string>
-    <string name="homeserver_problem_unreachable">ARVIO can\'t reach %1$s. Check that the server is on and that this device can connect to it.</string>
+    <string name="homeserver_problem_unreachable">CanCU TV can\'t reach %1$s. Check that the server is on and that this device can connect to it.</string>
     <string name="homeserver_problem_refused">%1$s refuses access. Check that your account on the server is allowed to use it.</string>
     <string name="player_err_plex_refused">Plex refused to play this. Away from your home network Plex may ask for a Plex Pass or a Remote Watch Pass.</string>
     <string name="player_err_home_server_refused">%1$s refused to play this. Check what your account on the server is allowed to play, or connect the server again in Settings.</string>
@@ -1857,8 +1857,8 @@
     <string name="trakt_not_authenticated">Not authenticated with Trakt</string>
     <string name="trakt_reconnect_required">Your Trakt authorization expired or was revoked. Connect Trakt again to resume syncing.</string>
     <string name="trakt_sync_refresh_failed">History was imported, but Continue Watching could not be fully refreshed. Saved items have been kept; try again later.</string>
-    <string name="trakt_sync_paused_notice">Trakt has not synced for over an hour. ARVIO keeps retrying; if this lasts, reconnect Trakt in Settings.</string>
-    <string name="trakt_session_unavailable">Trakt could not be reached, so syncing is paused. ARVIO keeps retrying; reconnect Trakt if this lasts.</string>
+    <string name="trakt_sync_paused_notice">Trakt has not synced for over an hour. CanCU TV keeps retrying; if this lasts, reconnect Trakt in Settings.</string>
+    <string name="trakt_session_unavailable">Trakt could not be reached, so syncing is paused. CanCU TV keeps retrying; reconnect Trakt if this lasts.</string>
     <string name="trakt_library_unavailable">Trakt could not be reached right now. Try again in a few minutes.</string>
     <string name="trakt_library_load_failed">Could not load this list from Trakt. Try again.</string>
     <string name="sync_supabase_auth_failed">Supabase auth failed</string>
@@ -2093,7 +2093,7 @@
     <string name="settings_stream_switch_to_parallel">Switch to Parallel</string>
     <string name="settings_stream_switch_to_sequential">Switch to Sequential</string>
     <string name="settings_builtin_collections_title">Built-in Collections</string>
-    <string name="settings_builtin_collections_desc">Show the built-in ARVIO Services / Genres / Franchises rails. Turn off to use only your own imported collections</string>
+    <string name="settings_builtin_collections_desc">Show the built-in CanCU TV Services / Genres / Franchises rails. Turn off to use only your own imported collections</string>
     <string name="settings_collections_installed">Installed collections: %1$s (%2$d rails)</string>
     <string name="catalog_collections_invalid">This is not a valid collections file (collections export JSON expected)</string>
     <string name="catalog_tmdb_title">TMDB catalog</string>
@@ -2156,7 +2156,7 @@
     <!-- Live TV AI subtitles -->
     <string name="live_ai_subtitles">AI subtitles</string>
     <string name="live_ai_subs_preparing">Preparing subtitles… %1$d s</string>
-    <string name="live_ai_subs_no_key">AI subtitles need a Gemini API key, or ARVIO Premium. See arvio.tv</string>
+    <string name="live_ai_subs_no_key">AI subtitles need a Gemini API key, or CanCU TV Premium. See arvio.tv</string>
     <string name="live_ai_subs_invalid_key">AI subtitles: the Gemini API key was rejected</string>
     <string name="live_ai_subs_quota">AI subtitles paused: Gemini quota reached</string>
     <string name="live_ai_subs_offline">AI subtitles: no internet connection</string>
@@ -2167,7 +2167,7 @@
     <string name="live_ai_subs_key_valid">Gemini API key works</string>
     <string name="live_ai_subs_key_rejected">Gemini rejected this API key</string>
     <string name="live_ai_subs_key_unchecked">Couldn\'t check the API key (offline?)</string>
-    <string name="live_ai_subs_needs_key">Add a Gemini API key, or use ARVIO Premium. See arvio.tv</string>
+    <string name="live_ai_subs_needs_key">Add a Gemini API key, or use CanCU TV Premium. See arvio.tv</string>
     <string name="live_ai_subs_auto_title">Auto-translate when a channel starts</string>
     <string name="live_ai_subs_auto_desc">Every channel starts with AI subtitles on, without picking them in the subtitle menu</string>
     <string name="show_addon_stream_details">Show add-on stream details</string>
@@ -2276,7 +2276,7 @@
     <string name="secondary_audio">Secondary audio</string>
     <string name="secondary_audio_desc">Used when your preferred audio language is not on the stream.</string>
     <string name="external_player">External player</string>
-    <string name="external_player_desc">Open films and episodes in another video app, such as VLC or MX Player. ARVIO then cannot save your progress or scrobble to Trakt. Live TV keeps ARVIO\'s player.</string>
+    <string name="external_player_desc">Open films and episodes in another video app, such as VLC or MX Player. CanCU TV then cannot save your progress or scrobble to Trakt. Live TV keeps CanCU TV\'s player.</string>
     <string name="external_player_missing">No video app found to open this stream. Playing it here.</string>
     <string name="auto_source_failover">Switch source automatically</string>
     <string name="auto_source_failover_desc">When a source fails to start or stops, try the next one. Off: stay on the source and show the error, so you can retry or pick another.</string>
@@ -2295,7 +2295,7 @@
     <string name="live_diag_switching_server">Switching to backup server</string>
     <string name="usenet_title">Usenet</string>
     <string name="usenet_settings_desc">Stream NZBs from your own Usenet provider and indexers</string>
-    <string name="usenet_intro">Add your Usenet provider and at least one Newznab indexer. Movies and episodes then list Usenet releases under Sources, and ARVIO streams them straight from your provider: playback starts after a few articles, not after a full download.</string>
+    <string name="usenet_intro">Add your Usenet provider and at least one Newznab indexer. Movies and episodes then list Usenet releases under Sources, and CanCU TV streams them straight from your provider: playback starts after a few articles, not after a full download.</string>
     <string name="usenet_enabled">Show Usenet releases in Sources</string>
     <string name="usenet_provider">Usenet provider</string>
     <string name="usenet_provider_not_set">No provider set up</string>
@@ -2313,7 +2313,7 @@
     <string name="usenet_label_host">Server</string>
     <string name="usenet_label_port">Port</string>
     <string name="usenet_label_connections">Connections</string>
-    <string name="usenet_connections_help">How many connections ARVIO may open at once</string>
+    <string name="usenet_connections_help">How many connections CanCU TV may open at once</string>
     <string name="usenet_label_ssl">Use SSL</string>
     <string name="usenet_label_indexer_name">Name</string>
     <string name="usenet_label_indexer_url">Indexer URL</string>
@@ -2348,7 +2348,7 @@
     <string name="settings_value_black">Black</string>
     <string name="settings_value_gray">Gray</string>
     <string name="get_started_title">Add a source to start watching</string>
-    <string name="get_started_body">ARVIO is a player: it comes without channels, films or series. Add your own source and everything plays right here.</string>
+    <string name="get_started_body">CanCU TV is a player: it comes without channels, films or series. Add your own source and everything plays right here.</string>
     <string name="get_started_iptv_title">TV channels (IPTV)</string>
     <string name="get_started_iptv_desc">Add an M3U playlist, Xtream Codes login or Stalker portal</string>
     <string name="get_started_addons_title">Add-ons</string>
@@ -2402,7 +2402,7 @@
     <string name="iptv_vod_search_again">Search again</string>
     <string name="iptv_vod_search_searching">Searching your playlist…</string>
     <string name="iptv_vod_search_none">Nothing found. Try fewer or other words.</string>
-    <string name="iptv_vod_search_pick">Pick the right entry. ARVIO remembers it for this title.</string>
+    <string name="iptv_vod_search_pick">Pick the right entry. CanCU TV remembers it for this title.</string>
     <string name="iptv_vod_search_linked">Linked. This entry is offered first from now on.</string>
     <string name="iptv_vod_search_episode_missing">Linked, but this series has no S%1$dE%2$d in your playlist.</string>
     <string name="iptv_vod_search_not_saved">Playing it now, but this title has no ID to remember the link by.</string>
