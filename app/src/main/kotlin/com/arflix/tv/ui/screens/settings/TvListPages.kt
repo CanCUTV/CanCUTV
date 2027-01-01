@@ -39,6 +39,7 @@ internal class TvListPageActions(
 internal fun tvListPage(setup: TvListSetup, actions: TvListPageActions): SetupPage {
     val label = stringResource(if (setup.isChange) R.string.tv_list_change else R.string.tv_list_add)
     return when (setup.view) {
+        TvListView.PIN -> pinPage(setup, label)
         TvListView.KIND -> kindPage(setup, actions, label)
         TvListView.PASTE -> pastePage(setup, label)
         TvListView.FIELDS -> fieldsPage(setup, actions, label)
@@ -57,6 +58,34 @@ internal fun tvListPage(setup: TvListSetup, actions: TvListPageActions): SetupPa
             buttons = listOf(SetupButton("done", stringResource(R.string.setup_done), main = true) { setup.back() }),
         )
     }
+}
+
+@Composable
+private fun pinPage(setup: TvListSetup, label: String): SetupPage {
+    val error = setup.pinError
+    return SetupPage(
+        id = if (error != null) "pin-error" else "pin",
+        label = label,
+        step = 0,
+        mood = if (error != null) SetupMood.PROBLEM else SetupMood.NONE,
+        title = if (error != null) "PIN login failed" else "CanCU TV Login",
+        about = error ?: "Enter the PIN provided by CanCU TV to load your channels.",
+        fields = listOf(
+            SetupField(
+                id = "pin",
+                label = "PIN",
+                value = setup.pin,
+                hint = "Enter your PIN",
+                kind = SetupTextKind.TEXT,
+            ) { setup.typePin(it) }
+        ),
+        buttons = listOf(
+            SetupButton("login", if (error != null) "Try again" else "Log In", main = true) { setup.loginWithPin() },
+            SetupButton("other", "Other options") { setup.openKind() },
+        ),
+        note = "Need a PIN? Visit cancutv.com or contact CanCU TV support.",
+        firstFocus = "pin",
+    )
 }
 
 @Composable
@@ -279,3 +308,4 @@ private fun foundPage(setup: TvListSetup, actions: TvListPageActions, label: Str
 }
 
 private fun longDate(ms: Long, locale: Locale): String = DateFormat.getDateInstance(DateFormat.LONG, locale).format(Date(ms))
+
