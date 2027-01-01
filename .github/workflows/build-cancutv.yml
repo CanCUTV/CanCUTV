@@ -6,6 +6,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
+
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -14,12 +15,20 @@ jobs:
         uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: "17"
+          java-version: '17'
 
-      - name: Set up Gradle
+      - name: Setup Gradle
         uses: gradle/actions/setup-gradle@v4
 
-      - name: Build sideload debug APK
+      - name: Create secrets.properties
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: echo "TMDB_API_KEY=$TMDB_API_KEY" > secrets.properties
+
+      - name: Make gradlew executable
+        run: chmod +x gradlew
+
+      - name: Build CanCU TV Debug APK
         run: ./gradlew :app:assembleSideloadDebug --no-daemon
 
       - name: Upload APK artifact
@@ -27,3 +36,4 @@ jobs:
         with:
           name: cancu-tv-debug-apk
           path: app/build/outputs/apk/sideload/debug/*.apk
+          if-no-files-found: error
