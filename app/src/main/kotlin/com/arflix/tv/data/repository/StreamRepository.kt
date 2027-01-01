@@ -655,15 +655,30 @@ class StreamRepository @Inject constructor(
 
     // Default addons - only built-in sources that work without configuration
     // Users must add their own streaming addons via Settings > Addons
-    private val defaultAddons = listOf(
-        AddonConfig(
-            id = "opensubtitles",
-            name = "OpenSubtitles v3",
-            baseUrl = "https://opensubtitles-v3.strem.io/subtitles",
-            type = AddonType.SUBTITLE,
-            isEnabled = true
+        private val defaultAddons = buildList {
+        add(
+            AddonConfig(
+                id = "opensubtitles",
+                name = "OpenSubtitles v3",
+                baseUrl = "https://strem.io",
+                type = AddonType.SUBTITLE,
+                isEnabled = true
+            )
         )
-    )
+        val torrentioManifest = BuildConfig.DEFAULT_TORRENTIO_MANIFEST.trim()
+        if (torrentioManifest.isNotBlank()) {
+            add(
+                AddonConfig(
+                    id = "com.stremio.torrentio.addon",
+                    name = "Torrentio",
+                    baseUrl = torrentioManifest,
+                    type = AddonType.CUSTOM,
+                    isEnabled = true
+                )
+            )
+        }
+    }
+
 
     private fun decodeHiddenBuiltIns(prefs: Preferences): Set<String> {
         val raw = prefs[hiddenBuiltInAddonsKey()].orEmpty()
