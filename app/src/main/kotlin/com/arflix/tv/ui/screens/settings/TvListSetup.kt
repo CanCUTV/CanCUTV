@@ -100,7 +100,7 @@ internal fun tvListName(host: String, used: Collection<String>): String {
         .first { name -> used.none { it.equals(name, ignoreCase = true) } }
 }
 
-internal enum class TvListView { KIND, PASTE, FIELDS, MORE, CHECKING, FOUND, NAME }
+internal enum class TvListView { PIN, KIND, PASTE, FIELDS, MORE, CHECKING, FOUND, NAME }
 
 /** Where adding or changing a TV list stands. */
 @Stable
@@ -114,9 +114,13 @@ internal class TvListSetup(
     private val close: () -> Unit,
 ) {
     val isChange = start != null
-    var view by mutableStateOf(if (isChange) TvListView.FIELDS else TvListView.KIND)
+    var view by mutableStateOf(if (isChange) TvListView.FIELDS else TvListView.PIN)
         private set
     var draft by mutableStateOf(start ?: TvListDraft())
+        private set
+
+    var pin by mutableStateOf("")
+    var pinError by mutableStateOf<String?>(null)
         private set
 
     /** Why the last check failed; the fields say it until something is typed. */
@@ -131,6 +135,57 @@ internal class TvListSetup(
         private set
     private var saved: TvListDraft? = null
     private var job: Job? = null
+    private var checkingFromPin = false
+
+    fun typePin(text: String) {
+        pin = text
+        pinError = null
+    }
+
+    fun openKind() {
+        pinError = null
+        view = TvListView.KIND
+    }
+
+    fun loginWithPin() {
+        val cleaned = pin.trim()
+        if (cleaned.length < 4) {
+            pinError = "Please enter your CanCU TV PIN (at least 4 characters)."
+            return
+        }
+        pinError = null
+        checkingFromPin = true
+        view = TvListView.CHECKING
+        job?.cancel()
+        job = scope.launch {
+            when (val lookup = CancuPinClient.lookupPin(cleaned)) {
+                is CancuPinResult.Failure -> {
+                    pinError = lookup.message
+                    view = TvListView.PIN
+                }
+                is CancuPinResult.Success -> {
+                    draft = TvListDraft(
+                        kind = TvListKind.LOGIN,
+                        address = lookup.portalUrl,
+                        user = lookup.username,
+                        password = lookup.password,
+                        name = "CanCU TV",
+                    )
+                    problem = null
+                    showsMissing = false
+                    val result = test(draft.source())
+                    if (result is IptvSourceTestResult.Works) {
+                        contents = result.contents
+                        keep()
+                        view = TvListView.FOUND
+                    } else {
+                        pinError = "Your PIN was found, but the TV server could not verify it right now. Please try again."
+                        view = TvListView.PIN
+                    }
+                }
+            }
+        }
+    }
 
     fun choose(kind: TvListKind) {
         if (kind != draft.kind) draft = TvListDraft(kind = kind)
@@ -184,8 +239,10 @@ internal class TvListSetup(
             problem = null
             return
         }
+        checkingFromPin = false
         view = TvListView.CHECKING
         val checked = draft
+        job?.cancel()
         job = scope.launch {
             val result = test(checked.source())
             if (result is IptvSourceTestResult.Works) {
@@ -214,13 +271,14 @@ internal class TvListSetup(
 
     fun back() {
         when (view) {
-            TvListView.KIND -> close()
+            TvListView.PIN -> close()
+            TvListView.KIND -> if (isChange) close() else view = TvListView.PIN
             TvListView.PASTE -> view = TvListView.KIND
             TvListView.FIELDS -> if (isChange) close() else view = TvListView.KIND
             TvListView.MORE -> view = TvListView.FIELDS
             TvListView.CHECKING -> {
                 job?.cancel()
-                view = TvListView.FIELDS
+                view = if (checkingFromPin) TvListView.PIN else TvListView.FIELDS
             }
             TvListView.FOUND -> finish()
             TvListView.NAME -> view = TvListView.FOUND
