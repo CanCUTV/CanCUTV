@@ -25,8 +25,9 @@ jobs:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
           DEFAULT_TORRENTIO_MANIFEST: ${{ secrets.DEFAULT_TORRENTIO_MANIFEST }}
         run: |
-          echo "TMDB_API_KEY=$TMDB_API_KEY" > secrets.properties
-          echo "DEFAULT_TORRENTIO_MANIFEST=$
+          printf 'TMDB_API_KEY=%s\n' "$TMDB_API_KEY" > secrets.properties
+          printf 'DEFAULT_TORRENTIO_MANIFEST=%s\n' "$DEFAULT_TORRENTIO_MANIFEST" >> secrets.properties
+
 
       - name: Make gradlew executable
         run: chmod +x gradlew
