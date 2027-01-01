@@ -1,6 +1,8 @@
+```kotlin
 package com.arflix.tv.ui.screens.home
 
 import android.content.Context
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -11,6 +13,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
@@ -35,6 +38,8 @@ import androidx.compose.ui.focus.FocusRequester
 import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
@@ -119,7 +124,7 @@ class HomeGetStartedViewModel @Inject constructor(
     private companion object {
         const val PREFS = "arvio_get_started"
         const val KEY_DONE = "sources_prompt_done"
-        const val SETTLE_MS = 4_000L
+        const val SETTLE_MS = 1_500L
     }
 }
 
@@ -152,13 +157,29 @@ fun HomeGetStartedPrompt(
                 Modifier.verticalScroll(rememberScrollState()).padding(24.dp),
                 verticalArrangement = Arrangement.spacedBy(10.dp),
             ) {
-                Text(stringResource(R.string.get_started_title), fontSize = 22.sp, fontWeight = FontWeight.Bold)
-                Text(stringResource(R.string.get_started_body), fontSize = 15.sp, color = Color.White.copy(alpha = 0.75f))
+                Image(
+                    painter = painterResource(id = R.drawable.ic_cancutv_logo),
+                    contentDescription = "CanCU TV",
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier.height(52.dp).align(Alignment.CenterHorizontally),
+                )
+                Spacer(Modifier.size(2.dp))
+                Text(
+                    "Welcome to CanCU TV",
+                    fontSize = 22.sp,
+                    fontWeight = FontWeight.Bold,
+                    modifier = Modifier.align(Alignment.CenterHorizontally),
+                )
+                Text(
+                    "Log in with your customer PIN to load your live TV channels, guide, and account.",
+                    fontSize = 15.sp,
+                    color = Color.White.copy(alpha = 0.75f),
+                )
                 Spacer(Modifier.size(6.dp))
                 GetStartedOption(
                     icon = Icons.Default.LiveTv,
-                    title = stringResource(R.string.get_started_iptv_title),
-                    subtitle = stringResource(R.string.get_started_iptv_desc),
+                    title = "Log in with CanCU TV PIN",
+                    subtitle = "Tap here to open TV setup and enter your PIN",
                     modifier = Modifier.focusRequester(firstOption),
                     onClick = { choose("iptv") },
                 )
@@ -230,3 +251,4 @@ private fun GetStartedLater(onClick: () -> Unit) {
         )
     }
 }
+```
