@@ -2886,12 +2886,13 @@ private fun MobileHomeHeader(
         horizontalArrangement = Arrangement.SpaceBetween,
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Icon(
-            painter = painterResource(R.drawable.ic_arvio_wordmark),
-            contentDescription = "ARVIO",
-            tint = Color.White,
-            modifier = Modifier.height(16.dp).testTag("mobile_home_wordmark"),
-        )
+        androidx.compose.foundation.Image(
+    painter = painterResource(R.drawable.ic_cancutv_logo),
+    contentDescription = "CanCU TV",
+    contentScale = androidx.compose.ui.layout.ContentScale.Fit,
+    modifier = Modifier.height(36.dp).testTag("mobile_home_wordmark"),
+)
+        
         com.arflix.tv.ui.components.MobileAccountButton(
             profile = currentProfile,
             onSwitchProfile = onSwitchProfile,
