@@ -250,4 +250,4 @@ private fun GetStartedLater(onClick: () -> Unit) {
         )
     }
 }
-```
+
