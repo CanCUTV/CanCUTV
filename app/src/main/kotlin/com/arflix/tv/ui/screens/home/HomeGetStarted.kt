@@ -1,4 +1,3 @@
-```kotlin
 package com.arflix.tv.ui.screens.home
 
 import android.content.Context
